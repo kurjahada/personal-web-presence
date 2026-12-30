@@ -1,0 +1,109 @@
+
+body {
+    background-color: #f4f6fb;
+    font-family: Arial, sans-serif;
+    color: #263238;
+    margin: 0;
+    padding: 40px;
+}
+
+h1 {
+    color: #3157a4;
+    font-size: 42px;
+    text-align: center;
+}
+
+h2 {
+    color: #3157a4;
+    margin-top: 30px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+ul {
+    background-color: white;
+    padding: 25px 45px;
+    border-radius: 12px;
+    line-height: 2;
+    max-width: 300px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 15px 25px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #3157a4;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e67e22;
+}
+
+.project-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+    max-width: 550px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.project-card h3 {
+    color: #3157a4;
+    font-size: 22px;
+}
+
+.project-card p {
+    line-height: 1.6;
+}
+
+/* Mobile Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 20px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .project-card {
+        width: auto;
+        max-width: 100%;
+    }
+
+    ul {
+        max-width: 100%;
+    }
+
+}
+
